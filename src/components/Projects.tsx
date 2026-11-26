@@ -12,7 +12,7 @@ const projects: Project[] = [
     description:
       "A job application tracking platform that helps users manage their job applications, monitor application statuses, and stay organized throughout their job search.",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
-    liveUrl: "", // Add your WorkNest Vercel link here
+    liveUrl: "https://worknest-seven-virid.vercel.app/", // Add your WorkNest Vercel link here
     status: "In progress",
   },
   {
@@ -28,7 +28,7 @@ const projects: Project[] = [
     description:
       "A payment-focused project exploring a clean interface and a simple, user-friendly digital payment experience.",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
-    liveUrl: "", // Add your Mpay Vercel link here
+    liveUrl: "https://m-pay-l9n9.vercel.app/", // Add your Mpay Vercel link here
     status: "In progress",
   },
 ];
